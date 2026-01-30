@@ -57,6 +57,7 @@ function init()
     symbolElement.checked = Settings.symbols;
     symListElement.value = Settings.symbolList;
     ambigElement.checked = Settings.excludeAmbiguous;
+    startLetterElement.checked = Settings.startLetter;
     genCountElement.selectedIndex = Settings.generateCount - 1;
 }
 
